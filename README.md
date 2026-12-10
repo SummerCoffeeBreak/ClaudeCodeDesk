@@ -10,8 +10,8 @@ ClaudeCode Desk 是一个在本机管理 Claude Code 任务的桌面工具。
 
 | 文件 | 给谁 |
 |---|---|
-| `ClaudeCode Desk-安装-v<版本>-Windows.exe` | Windows |
-| `ClaudeCode Desk-v<版本>-Mac.zip` | Mac |
+| `ClaudeCode-Desk-Setup-v<版本>-Windows.exe` | Windows |
+| `ClaudeCode-Desk-v<版本>-Mac.zip` | Mac |
 
 ## 安装 / 升级
 
