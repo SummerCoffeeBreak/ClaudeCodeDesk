@@ -1,11 +1,14 @@
 {
   "app": "ClaudeCode Desk",
-  "version": "1.0.17",
-  "released_at": "2026-11-29",
-  "page": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk/releases/tag/v1.0.17",
+  "version": "1.0.19",
+  "released_at": "2026-12-10",
+  "page": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk/releases/tag/v1.0.19",
   "notes": [
-    "派子任务可以选子 agent 用的模型",
-    "输入框草稿刷新后图片附件也还在",
-    "导出对话文件名改成「对话记录-任务名-时间」"
+    "新增：有新版本时左栏底部会提示，点一下打开下载页",
+    "子任务里可以再派子任务",
+    "派子任务弹窗记住上次选的模型和对话选项",
+    "选图片模型派子任务时单独启动，左栏可见、有自己的资料文件夹",
+    "子任务资料文件夹按「编号-日期-任务简称」命名",
+    "设置 → 模型列表里每个模型可以直接测试；地址带路径时会提醒"
   ]
 }
