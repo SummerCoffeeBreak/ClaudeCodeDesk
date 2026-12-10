@@ -1,0 +1,11 @@
+{
+  "app": "ClaudeCode Desk",
+  "version": "1.0.17",
+  "released_at": "2026-11-29",
+  "page": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk/releases/tag/v1.0.17",
+  "notes": [
+    "派子任务可以选子 agent 用的模型",
+    "输入框草稿刷新后图片附件也还在",
+    "导出对话文件名改成「对话记录-任务名-时间」"
+  ]
+}
