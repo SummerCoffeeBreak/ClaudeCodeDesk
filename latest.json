@@ -1,10 +1,12 @@
 {
   "app": "ClaudeCode Desk",
-  "version": "1.0.20",
-  "released_at": "2026-12-10",
-  "page": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk/releases/tag/v1.0.20",
+  "version": "1.0.21",
+  "released_at": "2026-12-11",
+  "page": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/tag/v1.0.21",
   "notes": [
-    "修复：删除子任务时页面弹出红色错误、Desk 停止响应的问题",
-    "安装包文件名改为英文，下载后的文件名不再被改乱"
+    "新增目标模式：给出目标和怎样算做完，Claude 一轮轮推进直到做完，可派子任务并选第三方模型",
+    "子任务模式优化：结论交回更清楚，右栏显示目标卡片、历史目标和任务进度",
+    "弹窗、下拉框、按钮等界面细节统一优化，消息里的图片可点开放大",
+    "公开仓库改名为 ClaudeCodeDesk-Release，检查更新和下载地址已同步"
   ]
 }

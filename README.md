@@ -6,7 +6,7 @@ ClaudeCode Desk 是一个在本机管理 Claude Code 任务的桌面工具。
 
 ## 下载
 
-到 [Releases](https://github.com/SummerCoffeeBreak/ClaudeCodeDesk/releases/latest) 页面，在 Assets 里下载对应系统的文件：
+到 [Releases](https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/latest) 页面，在 Assets 里下载对应系统的文件：
 
 | 文件 | 给谁 |
 |---|---|
