@@ -1,12 +1,13 @@
 {
   "app": "ClaudeCode Desk",
   "version": "1.0.22",
-  "released_at": "2026-12-11",
+  "released_at": "2026-12-12",
   "page": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/tag/v1.0.22",
   "notes": [
-    "新增目标模式：给出目标和怎样算做完，Claude 一轮轮推进直到做完，可派子任务并选第三方模型",
-    "子任务模式优化：结论交回更清楚，右栏显示目标卡片、历史目标和任务进度",
-    "弹窗、下拉框、按钮等界面细节统一优化，消息里的图片可点开放大",
+    "新增应用内自动更新：发现新版后可在左栏一键后台下载，显示进度、可取消",
+    "下载完自动校验 sha256 和文件大小，点安装即可，装好后自动重新打开",
+    "后台定期检查新版本（启动 1 分钟后及每 6 小时），有新版时发系统通知",
+    "直连 GitHub 失败时自动走系统代理下载",
     "公开仓库改名为 ClaudeCodeDesk-Release，检查更新和下载地址已同步"
   ],
   "assets": {
