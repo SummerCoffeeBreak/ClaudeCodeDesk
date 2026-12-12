@@ -1,25 +1,25 @@
 {
   "app": "ClaudeCode Desk",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "released_at": "2026-12-12",
-  "page": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/tag/v1.0.22",
+  "page": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/tag/v1.0.23",
   "notes": [
-    "新增应用内自动更新：发现新版后可在左栏一键后台下载，显示进度、可取消",
-    "下载完自动校验 sha256 和文件大小，点安装即可，装好后自动重新打开",
-    "后台定期检查新版本（启动 1 分钟后及每 6 小时），有新版时发系统通知",
-    "直连 GitHub 失败时自动走系统代理下载",
-    "公开仓库改名为 ClaudeCodeDesk-Release，检查更新和下载地址已同步"
+    "目标模式状态栏精简：在跑只留「暂停」、停下只留「恢复」，编辑、移入历史、删除记录收进「更多」",
+    "目标进度和右栏子任务卡片实时对齐；完成时不再把整段结论塞进状态栏",
+    "目标「恢复」时会话记录不在了会自动换新会话，带上目标和进度接着跑，不再报错",
+    "修掉模型菜单里 Claude 选项有时不显示的问题",
+    "第三方平台的模型可以填上下文窗口，百分比和自动压缩按真实窗口算"
   ],
   "assets": {
     "win": {
-      "url": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/download/v1.0.22/ClaudeCode-Desk-Setup-v1.0.22-Windows.exe",
-      "sha256": "19e075d8307f4ed7e558007921c0d271851cbce792c089ec4f2b63a06258be10",
-      "size": 143301656
+      "url": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/download/v1.0.23/ClaudeCode-Desk-Setup-v1.0.23-Windows.exe",
+      "sha256": "3287149b59f95273dc594ad51194d3cfa2cdc9cc95e0a1e27d92f50f181ae053",
+      "size": 143302877
     },
     "mac": {
-      "url": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/download/v1.0.22/ClaudeCode-Desk-v1.0.22-Mac.zip",
-      "sha256": "ff5499a30f697317d0eb55606c92540c187f3e277f9b05a533d07c3dd45bc850",
-      "size": 657700
+      "url": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/download/v1.0.23/ClaudeCode-Desk-v1.0.23-Mac.zip",
+      "sha256": "0d878d6a7fe3efcc77d1cadffe5bc36b9997df8ef4505fa86bcb6a77d226dc4a",
+      "size": 662289
     }
   }
 }
