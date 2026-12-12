@@ -1,12 +1,24 @@
 {
   "app": "ClaudeCode Desk",
-  "version": "1.0.21",
+  "version": "1.0.22",
   "released_at": "2026-12-11",
-  "page": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/tag/v1.0.21",
+  "page": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/tag/v1.0.22",
   "notes": [
     "新增目标模式：给出目标和怎样算做完，Claude 一轮轮推进直到做完，可派子任务并选第三方模型",
     "子任务模式优化：结论交回更清楚，右栏显示目标卡片、历史目标和任务进度",
     "弹窗、下拉框、按钮等界面细节统一优化，消息里的图片可点开放大",
     "公开仓库改名为 ClaudeCodeDesk-Release，检查更新和下载地址已同步"
-  ]
+  ],
+  "assets": {
+    "win": {
+      "url": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/download/v1.0.22/ClaudeCode-Desk-Setup-v1.0.22-Windows.exe",
+      "sha256": "19e075d8307f4ed7e558007921c0d271851cbce792c089ec4f2b63a06258be10",
+      "size": 143301656
+    },
+    "mac": {
+      "url": "https://github.com/SummerCoffeeBreak/ClaudeCodeDesk-Release/releases/download/v1.0.22/ClaudeCode-Desk-v1.0.22-Mac.zip",
+      "sha256": "ff5499a30f697317d0eb55606c92540c187f3e277f9b05a533d07c3dd45bc850",
+      "size": 657700
+    }
+  }
 }
